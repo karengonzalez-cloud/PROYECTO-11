@@ -1,0 +1,10 @@
+# Evitar subir llaves locales
+config.js
+.env
+
+# Carpetas de VS Code
+.vscode/
+
+# Logs y temporales
+node_modules/
+npm-debug.log*

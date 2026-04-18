@@ -1,0 +1,130 @@
+:root {
+    --primary: #f472b6; /* Rosa pastel tech */
+    --bg-main: #0f172a;
+    --bg-card: #1e293b;
+    --text-white: #f8fafc;
+    --text-gray: #94a3b8;
+    --shadow-soft: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-white);
+    font-family: 'Inter', system-ui, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header & Búsqueda Autodesplegable */
+header {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.search-wrapper input {
+    width: 200px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    border: 2px solid var(--bg-card);
+    background: var(--bg-card);
+    color: white;
+    font-size: 1rem;
+    transition: all 0.4s ease;
+    outline: none;
+    box-shadow: var(--shadow-soft);
+}
+
+.search-wrapper input:focus {
+    width: 400px;
+    border-color: var(--primary);
+}
+
+/* Grid de 12 por página */
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Tarjetas con sombras */
+.movie-card {
+    background: var(--bg-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.movie-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+.poster {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.info {
+    padding: 15px;
+}
+
+.title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+    color: var(--primary);
+}
+
+.rating {
+    font-size: 0.85rem;
+    background: #334155;
+    padding: 4px 10px;
+    border-radius: 8px;
+    color: #ffd700;
+}
+
+.overview {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    color: var(--text-gray);
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.pagination-controls {
+    text-align: center;
+    padding: 40px;
+}
+
+button {
+    background: var(--primary);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+button:hover {
+    filter: brightness(1.1);
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+button:disabled {
+    background: #334155;
+    cursor: not-allowed;
+}
